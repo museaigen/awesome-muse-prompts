@@ -1,0 +1,293 @@
+# 80s & 90s Retro Video
+
+[← Back to Index](../README.md) · [中文版](./80s-90s-retro-video.zh.md) · [Browse Live Topic on Muse AI Generator →](https://www.museaigen.com/gallery/topics/80s-90s-retro-video)
+
+A collection of prompts for generating popular 80s/90s nostalgic videos on TikTok.
+
+This collection contains **14** curated prompts.
+
+---
+
+### 1996 Dusk Corner Grocery Store
+
+**Type:** Video · **Aspect Ratio:** `16:9`
+
+[![1996 Dusk Corner Grocery Store](https://img.museaigen.com/datasite/covers/b7f08e60-8acc-44bd-8f65-0c48cd293601.webp)](https://www.museaigen.com/gallery/1996-dusk-corner-grocery-store)
+
+> ▶ **[Watch HD Video & Try This Prompt Online →](https://www.museaigen.com/gallery/1996-dusk-corner-grocery-store)**
+
+<details>
+<summary><b>View Full Prompt</b></summary>
+
+```text
+6:30 PM at dusk in a small Chinese town in 1996, with warm orange and pale violet twilight clouds. On a street corner stands an old brick-and-wood neighborhood grocery store lit by a warm incandescent bulb; the open wooden windowsill is lined with glass candy jars, vintage glass soda bottles, and colorful snack packets. On the concrete outside sits an old white chest freezer beside a large pagoda tree and a few small folding stools, while blurred silhouettes of pedestrians and cyclists pass down the distant alley. Rich 1990s everyday Chinese street atmosphere, Kodak Portra 400 film colors, soft halation, gentle film grain, cinematic composition, 9:16 vertical, no garbled Chinese text. Slow, gentle handheld cinematic push-in moving from the street corner toward the warm glowing shop window. The doorway curtain sways softly in the evening breeze, tiny moths flutter around the porch light, and a blurred bicycle silhouette glides past in the alley. Warm, tranquil, nostalgic vintage film feel.
+```
+
+</details>
+
+---
+
+### 1994 Summer Night CRT TV & Electric Fan
+
+**Type:** Video · **Aspect Ratio:** `16:9`
+
+[![1994 Summer Night CRT TV & Electric Fan](https://img.museaigen.com/datasite/covers/0a2c03de-811d-4313-9b71-ce2b26966c29.webp)](https://www.museaigen.com/gallery/1994-summer-night-crt-tv-electric-fan)
+
+> ▶ **[Watch HD Video & Try This Prompt Online →](https://www.museaigen.com/gallery/1994-summer-night-crt-tv-electric-fan)**
+
+<details>
+<summary><b>View Full Prompt</b></summary>
+
+```text
+A 1994 summer night inside an old Chinese bedroom with the overhead light off, half the room softly illuminated by the cool blue-white glow of a bulky CRT color television. On the wooden bed lie a glossy reddish bamboo mat and a thin floral quilt; at the bedside, a burning green mosquito coil sends up a slender wisp of blue-gray smoke. At the foot of the bed stands a vintage green metal-cage floor fan; the wooden window is open with sheer white curtains billowing gently toward a deep-blue starry summer sky and distant city lights. Deeply atmospheric retro film cinematography, low-light fine grain, quiet and nostalgic, 9:16 vertical. Subtle static pan. The vintage green fan oscillates slowly side to side, sheer curtains lift softly in the night breeze, the glowing red tip of the mosquito coil trails thin smoke upward, and soft shifting television light flickers gently across the wall. Profoundly peaceful summer-night stillness with zero visual artifacts.
+```
+
+</details>
+
+---
+
+### 1990s Winter Night Coal Stove & Roasted Tangerines
+
+**Type:** Video · **Aspect Ratio:** `16:9`
+
+[![1990s Winter Night Coal Stove & Roasted Tangerines](https://img.museaigen.com/datasite/covers/d14fafa0-76d7-49d4-8334-d1b7b7bbb5c0.webp)](https://www.museaigen.com/gallery/1990s-winter-night-coal-stove-tangerines)
+
+> ▶ **[Watch HD Video & Try This Prompt Online →](https://www.museaigen.com/gallery/1990s-winter-night-coal-stove-tangerines)**
+
+<details>
+<summary><b>View Full Prompt</b></summary>
+
+```text
+A 1990s ordinary Chinese family living room on a winter night under a low-hanging warm yellow incandescent bulb. In the foreground glows a red-hot honeycomb coal stove; two slightly charred tangerines and a roasted sweet potato sit along the iron rim while an old aluminum kettle steams softly on top. Beside the stove are two small wooden stools and an enamel mug printed with red flowers. In the background, limewashed walls with old New Year posters and a frost-rimmed wooden lattice window look out onto a quiet blue snowy night. Rich warm-versus-cool lighting contrast, blending Wong Kar-wai and Hirokazu Kore-eda cinematic mood, 35mm film grain, hyper-realistic, 9:16 vertical. Slow, steady macro tracking shot. Embers pulse softly inside the stove, gentle white steam curls from the kettle spout, roasted tangerine peels glisten lightly with warm oil, and fine snow drifts faintly outside the window. Calm, soothing rhythm with warm vintage film glow.
+```
+
+</details>
+
+---
+
+### 1995 Courtyard Well Chilled Watermelon
+
+**Type:** Video · **Aspect Ratio:** `16:9`
+
+[![1995 Courtyard Well Chilled Watermelon](https://img.museaigen.com/datasite/covers/bc6c4305-26cc-4e33-b6eb-f9daa3cdf6de.webp)](https://www.museaigen.com/gallery/1995-courtyard-well-chilled-watermelon)
+
+> ▶ **[Watch HD Video & Try This Prompt Online →](https://www.museaigen.com/gallery/1995-courtyard-well-chilled-watermelon)**
+
+<details>
+<summary><b>View Full Prompt</b></summary>
+
+```text
+4:30 PM on a summer afternoon in 1995 in a southern Chinese countryside family courtyard, golden late sunlight filtering through a grape arbor to cast dappled shadows. Beside an old bluestone well in the corner sits a deep-blue enamel basin filled with cool well water chilling half a sliced red watermelon and two glass soda bottles, water droplets clinging to the rim. Nearby are a yellowed bamboo chair and a palm-leaf fan; green vines climb the low red-brick wall where a vintage 28-inch black bicycle leans in the corner. Kodak film photography aesthetic, soft natural light, subtle film grain, warm nostalgic tones, cinematic depth of field, lifelike detail, 9:16 vertical, no modern objects, no text or watermarks. Static slow push-in camera gliding almost imperceptibly forward. Grape leaves sway gently in the breeze, dappled shadows drift across the ground, subtle ripples shimmer across the basin water, and a few golden dust motes float in the air. Quiet, warm, authentic film texture without lens distortion.
+```
+
+</details>
+
+---
+
+### 1999 Summer Blackout Candlelight Homework
+
+**Type:** Video · **Aspect Ratio:** `16:9`
+
+[![1999 Summer Blackout Candlelight Homework](https://img.museaigen.com/datasite/covers/040b83c3-6f39-4ff1-a1e7-89cb571e32c3.webp)](https://www.museaigen.com/gallery/1999-summer-blackout-candlelight-homework)
+
+> ▶ **[Watch HD Video & Try This Prompt Online →](https://www.museaigen.com/gallery/1999-summer-blackout-candlelight-homework)**
+
+<details>
+<summary><b>View Full Prompt</b></summary>
+
+```text
+10 seconds, 16:9 widescreen, realistic nostalgic 1980s–1990s Chinese childhood memory. Summer night in 1999 inside an old rural house after a sudden power outage—pitch-dark surroundings illuminated only by a single warm flickering candle flame at the center, dramatic chiaroscuro contrast, no dialogue, no background music. Single continuous take, slow pull-back from close-up to medium close-up, no cuts, no transitions.
+Scene: On an old wooden desk covered in carved scratches stands a half-melted white candle stuck in the neck of an ink bottle, wax dripping down the glass as the flame sways gently. A sweat-drenched 9-year-old Chinese boy in a loose washed-out white undershirt leans over the desk writing in pencil on rough yellowed grid homework paper. Beside him lies an open double-decker tin pencil case printed with the multiplication table and Monkey King, holding stubby pencils with plastic extenders and a knife-sliced eraser; while writing, he waves a tattered palm-leaf fan with his other hand to shoo moths away from the flame.
+```
+
+</details>
+
+---
+
+### 1994 Tuning a Black-and-White TV Antenna
+
+**Type:** Video · **Aspect Ratio:** `16:9`
+
+[![1994 Tuning a Black-and-White TV Antenna](https://img.museaigen.com/datasite/covers/949e6a51-5d6f-4620-86fd-1121b76db0a8.webp)](https://www.museaigen.com/gallery/1994-tuning-black-and-white-tv-antenna)
+
+> ▶ **[Watch HD Video & Try This Prompt Online →](https://www.museaigen.com/gallery/1994-tuning-black-and-white-tv-antenna)**
+
+<details>
+<summary><b>View Full Prompt</b></summary>
+
+```text
+10 seconds, 16:9 widescreen, realistic nostalgic rural Chinese family memory. Winter night in 1994 inside a dim, humble countryside main room lit only by a single dim incandescent bulb and cool television glow, no dialogue, no background music. Single continuous take, static medium shot, no cuts, no transitions.
+Scene: Peeling earthen walls are decorated with old New Year prints and school certificates. On a chipped tall wooden table sits a 14-inch vintage wooden-cabinet black-and-white TV topped with two extended rabbit-ear antennas, its screen filled with flickering snow static. In the center, a 9-year-old boy in a thick sweater stands on tiptoe before the set, slowly rotating one antenna with one hand while firmly slapping the side casing with the other, eyes locked hopefully on the screen; behind him on a low wooden bench, two younger siblings wrapped in an old cotton quilt wait anxiously for cartoons to return.
+```
+
+</details>
+
+---
+
+### 1995 Father's Bicycle Backseat at Dusk
+
+**Type:** Video · **Aspect Ratio:** `16:9`
+
+[![1995 Father's Bicycle Backseat at Dusk](https://img.museaigen.com/datasite/covers/580fa258-ad3a-4f8b-a76f-5f31b2fd9ea1.webp)](https://www.museaigen.com/gallery/1995-father-bicycle-backseat-dusk)
+
+> ▶ **[Watch HD Video & Try This Prompt Online →](https://www.museaigen.com/gallery/1995-father-bicycle-backseat-dusk)**
+
+<details>
+<summary><b>View Full Prompt</b></summary>
+
+```text
+10 seconds, 16:9 widescreen, realistic nostalgic Chinese childhood memory. Late autumn to early winter dusk in 1995 along a northern rural dirt road lined with bare yellowing poplar trees, in melancholic nostalgic gray-brown and twilight blue tones, no dialogue, no background music. Single continuous take, smooth side tracking shot, no cuts, no transitions.
+Scene: A rural father in a dark-blue canvas work jacket and vintage liberation cap hunches forward, pedaling hard on an old, rusted black Yongjiu 28-inch bicycle. Perched on the cold iron rear rack sits a 6-year-old girl wearing a bright red floral quilted cotton jacket and a thick pink brushed scarf wrapped around her head, leaving only her bright eyes visible. She grips her father's jacket tightly with both hands, her dangling feet swinging gently as she holds a skewer of candied hawthorns, with gray-brick village houses sending curling hearth smoke into the twilight behind them.
+```
+
+</details>
+
+---
+
+### 1997 Classroom Coal Stove Winter Recess
+
+**Type:** Video · **Aspect Ratio:** `16:9`
+
+[![1997 Classroom Coal Stove Winter Recess](https://img.museaigen.com/datasite/covers/30408edc-363b-4704-831a-fb5fdbc951b1.webp)](https://www.museaigen.com/gallery/1997-classroom-coal-stove-recess)
+
+> ▶ **[Watch HD Video & Try This Prompt Online →](https://www.museaigen.com/gallery/1997-classroom-coal-stove-recess)**
+
+<details>
+<summary><b>View Full Prompt</b></summary>
+
+```text
+10 seconds, 16:9 widescreen, realistic nostalgic 1980s–1990s rural Chinese school memory. Freezing winter recess in 1997 inside a dilapidated rural elementary classroom, blending cold gray window light with the faint warm glow of stove embers, no dialogue, no background music. Single continuous take, smooth slow push-in, no cuts, no transitions.
+Scene: Pitted concrete floor and thick frost flowers covering the windows. In the center of the classroom stands a rusted black cast-iron coal stove with a long tin stovepipe angled out the window; dark-red embers glow inside while a soot-blackened aluminum kettle steams heavily on top. Five or six rural children in thick, worn quilted jackets and fingerless knit gloves huddle tightly around the stove, holding their chilblain-reddened hands toward the warmth as one boy uses a twig to carefully turn a charred, sizzling sweet potato and a foil-lined milk pouch warming along the stove rim.
+```
+
+</details>
+
+---
+
+### 2001 Small-Town Cassette & VCD Shop
+
+**Type:** Video · **Aspect Ratio:** `16:9`
+
+[![2001 Small-Town Cassette & VCD Shop](https://img.museaigen.com/datasite/covers/c063624e-9182-4874-b494-214a7af75ca2.webp)](https://www.museaigen.com/gallery/2001-town-cassette-record-shop)
+
+> ▶ **[Watch HD Video & Try This Prompt Online →](https://www.museaigen.com/gallery/2001-town-cassette-record-shop)**
+
+<details>
+<summary><b>View Full Prompt</b></summary>
+
+```text
+10 seconds, 16:9 widescreen, realistic nostalgic Chinese small-town memory. Chilly overcast afternoon in 2001 outside an old music and video store along a township street, contrasting cool vintage grays with warm interior shop light and authentic film grain, no dialogue, no background music. Single continuous take, slow lateral pan, no cuts, no transitions.
+Scene: The weathered glass door is plastered with yellowed, curling early-2000s Mandopop singer posters beside a large black speaker at the entrance. Inside, wooden shelves are packed tightly with clear plastic cassette tape cases and 5-yuan VCD/DVD discs in plastic sleeves. In the center foreground, a teenage boy in a worn gray jacket—having parked his vintage 28-inch black bicycle at the curb—stands before a rotating cassette rack outside, his cold-reddened fingers gently flipping through the tape cases one by one with quiet devotion while an old red three-wheeler glides slowly through the misty street behind him.
+```
+
+</details>
+
+---
+
+### 2004 Night Study Shared MP3 Earbuds
+
+**Type:** Video · **Aspect Ratio:** `16:9`
+
+[![2004 Night Study Shared MP3 Earbuds](https://img.museaigen.com/datasite/covers/399c276f-5acc-4f62-8b11-3eecb4525686.webp)](https://www.museaigen.com/gallery/2004-night-study-shared-mp3-earbuds)
+
+> ▶ **[Watch HD Video & Try This Prompt Online →](https://www.museaigen.com/gallery/2004-night-study-shared-mp3-earbuds)**
+
+<details>
+<summary><b>View Full Prompt</b></summary>
+
+```text
+10 seconds, 16:9 widescreen, realistic nostalgic Chinese school memory. Winter night in 2004 inside an aging middle school classroom with pitch-black windows outside and cold, stark fluorescent tube lighting inside, no dialogue, no background music. Single continuous take, static close-up to medium shot, no cuts, no transitions.
+Scene: Tall stacks of worn textbooks, exam papers, and Xinhua dictionaries crowd the desk, blocking the view ahead. In the center sit a 14-year-old boy and girl wearing oversized blue-and-white vintage tracksuit school uniforms. The boy carefully pulls a slim, USB-stick-shaped silver MP3 player from his jacket pocket, its tiny one-inch screen glowing pale blue with scrolling lyrics. A black wired earphone splits into two strands, one earbud in each deskmate's ear; heads bent as if studying, both suppress small smiles while glancing cautiously and excitedly toward the teacher's podium.
+```
+
+</details>
+
+---
+
+### 2002 Retro Town Internet Cafe Evening
+
+**Type:** Video · **Aspect Ratio:** `16:9`
+
+[![2002 Retro Town Internet Cafe Evening](https://img.museaigen.com/datasite/covers/dec0ecf4-44fd-45a5-a4a8-cbf4c75f016a.webp)](https://www.museaigen.com/gallery/2002-retro-internet-cafe-night)
+
+> ▶ **[Watch HD Video & Try This Prompt Online →](https://www.museaigen.com/gallery/2002-retro-internet-cafe-night)**
+
+<details>
+<summary><b>View Full Prompt</b></summary>
+
+```text
+10 seconds, 16:9 widescreen, realistic nostalgic 1990s-generation Chinese youth memory. Winter evening in 2002 inside a dim, damp underground town internet cafe, bathed in moody cyan-blue shadows and cool monitor glow, no dialogue, no background music. Single continuous take, extremely slow push-in down the narrow aisle, no cuts, no transitions.
+Scene: Two rows of bulky beige CRT monitors and yellowed PC towers line the dim room beneath a motionless old ceiling fan, with faint haze and dust floating in the air. On the right foreground sits a 15-year-old Chinese boy with slightly long layered hair, wearing a faded dark-blue school uniform jacket and cheap over-ear headphones with torn foam pads. Absorbed in the glowing CRT screen—faintly reflecting early-2000s game or retro chat graphics across his young face—his left hand deftly taps a yellowed mechanical keyboard beside a steaming cup of instant beef noodles and a glass bottle of soda.
+```
+
+</details>
+
+---
+
+### 1998 Frosty Morning Walk to School
+
+**Type:** Video · **Aspect Ratio:** `16:9`
+
+[![1998 Frosty Morning Walk to School](https://img.museaigen.com/datasite/covers/274ade79-bca0-47ff-bc23-87038eba23c7.webp)](https://www.museaigen.com/gallery/1998-frosty-morning-walk-to-school)
+
+> ▶ **[Watch HD Video & Try This Prompt Online →](https://www.museaigen.com/gallery/1998-frosty-morning-walk-to-school)**
+
+<details>
+<summary><b>View Full Prompt</b></summary>
+
+```text
+10 seconds, 16:9 widescreen, realistic nostalgic Chinese childhood memory. Early winter morning in 1998 on an endless rural dirt road in northern China shrouded in thick morning fog, rendered in a cold, desaturated slate-blue tone, no dialogue, no background music. Single continuous take, slow tracking shot from behind, no cuts, no transitions.
+Scene: The ground is hard, uneven frost-crusted frozen earth with white frost coating the dry grass, and bare poplar trees along the roadside fade into dense mist. In the center foreground walks an 8-year-old rural Chinese boy in a bulky faded army-green quilted jacket and a pilling dark-red knit earflap hat, carrying an old vintage cartoon backpack whose overly long straps sway slightly. He trudges alone along the frozen cart ruts, exhaling thick puffs of white breath, carrying a battered tin hand-warmer brazier to keep warm at school—solitary, quiet, and poignant.
+```
+
+</details>
+
+---
+
+### 2000 Boy with Torn Umbrella in Snowy Schoolyard
+
+**Type:** Video · **Aspect Ratio:** `16:9`
+
+[![2000 Boy with Torn Umbrella in Snowy Schoolyard](https://img.museaigen.com/datasite/covers/c87bd1df-adf2-4c82-bb0d-ef707d6444d8.webp)](https://www.museaigen.com/gallery/2000-boy-umbrella-snowy-schoolyard)
+
+> ▶ **[Watch HD Video & Try This Prompt Online →](https://www.museaigen.com/gallery/2000-boy-umbrella-snowy-schoolyard)**
+
+<details>
+<summary><b>View Full Prompt</b></summary>
+
+```text
+10 seconds, 16:9 widescreen, realistic nostalgic Chinese childhood memory. Early winter morning in 2000 inside a rural Chinese elementary schoolyard under light sleet and drifting mist, in a cold blue-gray color tone, no dialogue, no background music.
+
+Camera & spatial constraints: Single continuous take, no cuts, no hard edits, no transitions, no fades, no time jumps. The boy is the only large figure in the center foreground. Other students appear only far away in the background outside the old classrooms, small and distant in the mist, never approaching the boy or entering the foreground.
+
+Subject (fixed verbatim): A 7-year-old Chinese boy with short black hair, slightly messy bangs, cold-flushed cheeks, and a slim build. He wears a faded navy quilted cotton jacket, loose black trousers, and worn gray sneakers, with no scarf around his neck. He carries an old blue backpack printed with a bright Ultraman graphic and holds a faded dark-blue umbrella with two noticeable tears in the canopy and slightly bent ribs. His umbrella remains open the entire time, even when he pauses, and stays in his hand until the very end.
+
+Background: As the boy walks through the schoolyard, a row of weathered red-brick tiled classrooms with peeling walls and aged wooden windows looms faintly through the mist. In the distant open ground outside those classrooms, seven or eight tiny figures of rural students sweep snow with large bamboo brooms and shovels, forming a quiet spatial contrast with the solitary boy standing under his umbrella in the foreground.
+```
+
+</details>
+
+---
+
+### 2000 Rural School Winter Snow Sweeping
+
+**Type:** Video · **Aspect Ratio:** `16:9`
+
+[![2000 Rural School Winter Snow Sweeping](https://img.museaigen.com/datasite/covers/3b5bcb0c-58c8-49e9-8b84-dd896c64f4e8.webp)](https://www.museaigen.com/gallery/2000-rural-school-snow-sweeping)
+
+> ▶ **[Watch HD Video & Try This Prompt Online →](https://www.museaigen.com/gallery/2000-rural-school-snow-sweeping)**
+
+<details>
+<summary><b>View Full Prompt</b></summary>
+
+```text
+10 seconds, 16:9 widescreen, realistic nostalgic 1980s–1990s Chinese childhood memory. Early winter morning in 2000 at a northern Chinese rural elementary school. Light sleet falls through thin morning mist in a cold, desaturated blue-gray palette with authentic film grain, no dialogue, no background music.
+
+Camera: Single continuous take, static camera or extremely slow lateral pan, no cuts, no transitions, no fades, no time jumps.
+
+Scene & subjects: In the background stands a row of weathered red-brick single-story rural classrooms with peeling plaster, worn wooden window frames—some panes patched with yellowed newspaper—and icicles hanging from the eaves. Thick snow blankets the dirt courtyard. Outside the classrooms, seven or eight rural elementary school children aged 8 to 10 are earnestly clearing the snow together. Dressed in faded, bulky late-1990s quilted cotton jackets (dark red, army green, navy blue) with pilling knit hats and scarves, their cheeks and noses are flushed red from the cold as visible white breath puffs into the air. Several children grip tall vintage bamboo brooms with both hands to sweep the snow, while two others shovel snow piles with iron spades—natural, unpolished, deeply authentic everyday life.
+```
+
+</details>
+
+---
