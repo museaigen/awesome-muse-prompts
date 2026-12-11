@@ -29,7 +29,7 @@ Cinematic fashion and portrait close-up AI video prompts highlighting editorial 
 
 ### Twilight Rack-Focus Portrait Turning Away
 
-**Type:** Video · **Aspect Ratio:** `16:9` · **Source:** [x.com](https://x.com/bobolv235824/status/2126952398501650894)
+**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `16:9` · **Source:** [x.com](https://x.com/bobolv235824/status/2126952398501650894)
 
 [![Twilight Rack-Focus Portrait Turning Away](https://img.museaigen.com/datasite/covers/b1b76b2f-a09d-4f95-8856-c7ec1f81b342.webp)](https://www.museaigen.com/gallery/twilight-rack-focus-scarf-portrait-turn-away)
 
@@ -46,7 +46,7 @@ Feed the reference image as the actual starting frame for image-to-video, lockin
 
 ### Close-Up Elongated Face Deadpan Tilt Stare
 
-**Type:** Video · **Aspect Ratio:** `9:16` · **Source:** [x.com](https://x.com/bobolv235824/status/2128066833123332387)
+**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `9:16` · **Source:** [x.com](https://x.com/bobolv235824/status/2128066833123332387)
 
 [![Close-Up Elongated Face Deadpan Tilt Stare](https://img.museaigen.com/datasite/covers/978d1a0e-8a16-4faa-a5c9-3a2a5e366194.webp)](https://www.museaigen.com/gallery/close-up-elongated-face-deadpan-stare)
 
@@ -119,7 +119,7 @@ Beauty-filter slim-face template, delicate pointed chin, short philtrum, small u
 
 ### Night Street Handheld Cardigan Portrait
 
-**Type:** Video · **Aspect Ratio:** `9:16`
+**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `9:16`
 
 [![Night Street Handheld Cardigan Portrait](https://img.museaigen.com/datasite/covers/c816a2d2-759c-4a96-b7cb-8437af03c82b.webp)](https://www.museaigen.com/gallery/night-road-handheld-cardigan-portrait)
 
@@ -146,7 +146,7 @@ Realistic front-camera selfie and everyday vlog AI video prompts with natural ha
 
 ### Window-Light Extreme Close-Up Gaze and Blinks
 
-**Type:** Video · **Aspect Ratio:** `9:16` · **Source:** [x.com](https://x.com/bobolv235824/status/2125565638341263658)
+**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `9:16` · **Source:** [x.com](https://x.com/bobolv235824/status/2125565638341263658)
 
 [![Window-Light Extreme Close-Up Gaze and Blinks](https://img.museaigen.com/datasite/covers/42b8b723-a642-4c51-b0e6-a44f7cc2cc41.webp)](https://www.museaigen.com/gallery/window-light-extreme-closeup-gaze-and-blinks)
 
@@ -163,7 +163,7 @@ Prompt: Generate a video with a strict duration of 9.00 seconds and lifelike rea
 
 ### Car Backseat Selfie Lean-In and Shy Laugh
 
-**Type:** Video · **Aspect Ratio:** `9:16` · **Source:** [x.com](https://x.com/bobolv235824/status/2126597141590392961)
+**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `9:16` · **Source:** [x.com](https://x.com/bobolv235824/status/2126597141590392961)
 
 [![Car Backseat Selfie Lean-In and Shy Laugh](https://img.museaigen.com/datasite/covers/353f5799-d559-4293-a990-d519d84cd534.webp)](https://www.museaigen.com/gallery/car-backseat-selfie-lean-in-shy-laugh)
 
@@ -180,7 +180,7 @@ Generate a strict 10-second, 9:16 vertical, 24fps photorealistic front-facing ph
 
 ### Ferry Cabin Plaid Scarf Over-Shoulder Gaze
 
-**Type:** Video · **Aspect Ratio:** `16:9` · **Source:** [x.com](https://x.com/supereasyit/status/2115445144636023217)
+**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `16:9` · **Source:** [x.com](https://x.com/supereasyit/status/2115445144636023217)
 
 [![Ferry Cabin Plaid Scarf Over-Shoulder Gaze](https://img.museaigen.com/datasite/covers/872237e9-48fe-464a-96b3-7f21156e4824.webp)](https://www.museaigen.com/gallery/ferry-cabin-plaid-scarf-close-up-gaze)
 
@@ -210,7 +210,7 @@ First-person boyfriend POV AI video prompts featuring natural eye contact, cozy 
 
 ### Playful Girlfriend Handheld Phone POV
 
-**Type:** Video · **Aspect Ratio:** `9:16`
+**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `9:16`
 
 [![Playful Girlfriend Handheld Phone POV](https://img.museaigen.com/datasite/covers/e04c3e72-97e9-4864-a07a-ecac715141cb.webp)](https://www.museaigen.com/gallery/playful-girlfriend-handheld-pov)
 
@@ -227,7 +227,7 @@ My girlfriend acting playfully affectionate and clingy toward me, intimate mood,
 
 ### Night Snow Toss and Hair Flip
 
-**Type:** Video · **Aspect Ratio:** `9:16` · **Source:** [x.com](https://x.com/bobolv235824/status/2129066120250531929)
+**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `9:16` · **Source:** [x.com](https://x.com/bobolv235824/status/2129066120250531929)
 
 [![Night Snow Toss and Hair Flip](https://img.museaigen.com/datasite/covers/a4c45bed-424e-47a9-9e84-bb10d680c1e5.webp)](https://www.museaigen.com/gallery/night-snow-street-blonde-hair-toss-follow-cam)
 
@@ -319,7 +319,7 @@ Verify F000 rear view and tilted framing, F028 turn-around position, F034–F040
 
 ### Windy Rooftop Sunset Promise POV
 
-**Type:** Video · **Aspect Ratio:** `9:16` · **Source:** [x.com](https://x.com/7998l201/status/2107296871043744175)
+**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `9:16` · **Source:** [x.com](https://x.com/7998l201/status/2107296871043744175)
 
 [![Windy Rooftop Sunset Promise POV](https://img.museaigen.com/datasite/covers/55f7bc65-0fe8-4dc2-b79d-96b6729336a4.webp)](https://www.museaigen.com/gallery/windy-rooftop-sunset-promise-pov)
 
@@ -346,7 +346,7 @@ A collection of prompts for generating popular 80s/90s nostalgic videos on TikTo
 
 ### 1996 Dusk Corner Grocery Store
 
-**Type:** Video · **Aspect Ratio:** `16:9`
+**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `16:9`
 
 [![1996 Dusk Corner Grocery Store](https://img.museaigen.com/datasite/covers/b7f08e60-8acc-44bd-8f65-0c48cd293601.webp)](https://www.museaigen.com/gallery/1996-dusk-corner-grocery-store)
 
@@ -363,7 +363,7 @@ A collection of prompts for generating popular 80s/90s nostalgic videos on TikTo
 
 ### 1994 Summer Night CRT TV & Electric Fan
 
-**Type:** Video · **Aspect Ratio:** `16:9`
+**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `16:9`
 
 [![1994 Summer Night CRT TV & Electric Fan](https://img.museaigen.com/datasite/covers/0a2c03de-811d-4313-9b71-ce2b26966c29.webp)](https://www.museaigen.com/gallery/1994-summer-night-crt-tv-electric-fan)
 
@@ -380,7 +380,7 @@ A 1994 summer night inside an old Chinese bedroom with the overhead light off, h
 
 ### 1990s Winter Night Coal Stove & Roasted Tangerines
 
-**Type:** Video · **Aspect Ratio:** `16:9`
+**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `16:9`
 
 [![1990s Winter Night Coal Stove & Roasted Tangerines](https://img.museaigen.com/datasite/covers/d14fafa0-76d7-49d4-8334-d1b7b7bbb5c0.webp)](https://www.museaigen.com/gallery/1990s-winter-night-coal-stove-tangerines)
 
@@ -403,7 +403,7 @@ A 1990s ordinary Chinese family living room on a winter night under a low-hangin
 
 ### Windswept Beach White Scarf and Hair Tuck
 
-**Type:** Video · **Aspect Ratio:** `9:16` · **Source:** [x.com](https://x.com/bobolv235824/status/2127265472378986561)
+**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `9:16` · **Source:** [x.com](https://x.com/bobolv235824/status/2127265472378986561)
 
 [![Windswept Beach White Scarf and Hair Tuck](https://img.museaigen.com/datasite/covers/480acc28-0d7c-4178-ac73-f8ee71549776.webp)](https://www.museaigen.com/gallery/windswept-beach-white-scarf-hair-tuck)
 
@@ -477,7 +477,7 @@ Avoid the scarf turning camel, plaid, striped, or patterned with text; avoid spa
 
 ### Hong Kong Night Market Step-Printed Run
 
-**Type:** Video · **Aspect Ratio:** `16:9`
+**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `16:9`
 
 [![Hong Kong Night Market Step-Printed Run](https://img.museaigen.com/datasite/covers/d106cc8d-f191-4320-9214-13ae13903ffc.webp)](https://www.museaigen.com/gallery/hong-kong-night-market-step-printed-escape)
 
@@ -514,7 +514,7 @@ Negative Prompts: optical flow frame interpolation, smooth high frame rate, unif
 
 ### Blue Hour Snowboarder Carve and Jump
 
-**Type:** Video · **Aspect Ratio:** `9:16` · **Source:** [x.com](https://x.com/bobolv235824/status/2128867528885826001)
+**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `9:16` · **Source:** [x.com](https://x.com/bobolv235824/status/2128867528885826001)
 
 [![Blue Hour Snowboarder Carve and Jump](https://img.museaigen.com/datasite/covers/4a2e6254-9da0-4374-870d-cf7b8c7e174f.webp)](https://www.museaigen.com/gallery/blue-hour-white-suit-snowboarder-carve-jump)
 
@@ -577,7 +577,7 @@ The groomed slope shows longitudinal and cross-cut snow tracks, with red-orange 
 
 ### Retro Ferry Porthole Pink Hair Breeze
 
-**Type:** Video · **Aspect Ratio:** `1:1` · **Source:** [x.com](https://x.com/bobolv235824/status/2128877695782281657)
+**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `1:1` · **Source:** [x.com](https://x.com/bobolv235824/status/2128877695782281657)
 
 [![Retro Ferry Porthole Pink Hair Breeze](https://img.museaigen.com/datasite/covers/76d5e227-808e-4be9-85a1-dfb96f3797a7.webp)](https://www.museaigen.com/gallery/retro-ferry-porthole-pink-hair-breeze-cinematic)
 
@@ -680,7 +680,7 @@ Fabric and hair occlusion advances realistically: when pink hair covers a should
 
 ### Veiled on the Clouds
 
-**Type:** Video · **Aspect Ratio:** `16:9`
+**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `16:9`
 
 [![Veiled on the Clouds](https://img.museaigen.com/datasite/covers/c520adee-30b9-46c9-85b2-01c0ea005dec.webp)](https://www.museaigen.com/gallery/veiled-on-the-clouds)
 
@@ -738,7 +738,7 @@ Negative warning words: face swapping, veil removal, eyes revealed, hairstyle ch
 
 ### Vertical Poster Concept
 
-**Type:** Image · **Aspect Ratio:** `9:16`
+**Model:** [Muse Image](https://www.museaigen.com/models/muse-image) · **Type:** Image · **Aspect Ratio:** `9:16`
 
 [![Vertical Poster Concept](https://img.museaigen.com/datasite/covers/6cfea24b-6a6e-4836-915c-bef8a1e8d534.webp)](https://www.museaigen.com/gallery/vertical-poster-concept)
 
@@ -755,7 +755,7 @@ Design a vertical poster for an independent science-fiction film set in Türkiye
 
 ### Old-Master Portrait Look
 
-**Type:** Image · **Aspect Ratio:** `1:1`
+**Model:** [Muse Image](https://www.museaigen.com/models/muse-image) · **Type:** Image · **Aspect Ratio:** `1:1`
 
 [![Old-Master Portrait Look](https://img.museaigen.com/datasite/covers/0fd2a995-0505-4edd-b403-292f7ad248ac.webp)](https://www.museaigen.com/gallery/old-master-portrait-look)
 
@@ -774,7 +774,7 @@ Behind her, mottled teal and deep-blue plaster suggests age and quiet grandeur. 
 
 ### Renaissance Portrait
 
-**Type:** Image · **Aspect Ratio:** `1:1`
+**Model:** [Muse Image](https://www.museaigen.com/models/muse-image) · **Type:** Image · **Aspect Ratio:** `1:1`
 
 [![Renaissance Portrait](https://img.museaigen.com/datasite/covers/8afb3b8b-b384-4d10-925c-e60571f4c46e.webp)](https://www.museaigen.com/gallery/renaissance-portrait)
 
@@ -791,7 +791,7 @@ While preserving the subject's likeness and features, illustrate a classical Ren
 
 ### Claymation Character
 
-**Type:** Image · **Aspect Ratio:** `1:1`
+**Model:** [Muse Image](https://www.museaigen.com/models/muse-image) · **Type:** Image · **Aspect Ratio:** `1:1`
 
 [![Claymation Character](https://img.museaigen.com/datasite/covers/59a01b7e-a2e4-4c81-9c94-e880896c5eca.webp)](https://www.museaigen.com/gallery/claymation-character)
 
@@ -808,7 +808,7 @@ Transform the subject from the input image into appealing claymation character, 
 
 ### Photo With My Future Self
 
-**Type:** Image · **Aspect Ratio:** `1:1`
+**Model:** [Muse Image](https://www.museaigen.com/models/muse-image) · **Type:** Image · **Aspect Ratio:** `1:1`
 
 [![Photo With My Future Self](https://img.museaigen.com/datasite/covers/20f089aa-d64b-43de-ab12-8aa60bf879fe.webp)](https://www.museaigen.com/gallery/photo-with-my-future-self)
 
@@ -825,7 +825,7 @@ Generate an image of me and my future self in 30 years, looking at camera, heads
 
 ### Ferry Window Light
 
-**Type:** Video · **Aspect Ratio:** `16:9`
+**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `16:9`
 
 [![Ferry Window Light](https://img.museaigen.com/datasite/covers/606520ab-337b-48e3-a603-e3f89b47633b.webp)](https://www.museaigen.com/gallery/ferry-window-light)
 
@@ -842,7 +842,7 @@ A cinematic 10-second video of a beautiful young Asian woman on a moving ferry,p
 
 ### Close-Up Chat
 
-**Type:** Video · **Aspect Ratio:** `9:16`
+**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `9:16`
 
 [![Close-Up Chat](https://img.museaigen.com/datasite/covers/dc784492-4111-4563-961b-6430bfbdf87e.webp)](https://www.museaigen.com/gallery/close-up-chat)
 
@@ -883,7 +883,7 @@ Maintain continuity and stability in the character's identity, facial features, 
 
 ### Lipstick e-commerce
 
-**Type:** Image · **Aspect Ratio:** `9:16`
+**Model:** [Muse Image](https://www.museaigen.com/models/muse-image) · **Type:** Image · **Aspect Ratio:** `9:16`
 
 [![Lipstick e-commerce](https://img.museaigen.com/datasite/covers/ffb74b5c-9d7d-4e87-b95e-3a006c1a8a91.webp)](https://www.museaigen.com/gallery/lipstick-e-commerce)
 

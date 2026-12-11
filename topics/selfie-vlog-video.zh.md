@@ -10,7 +10,7 @@
 
 ### 阴天窗光极近脸部移目与慢眨眼
 
-**类型:** 视频 · **比例:** `9:16` · **来源:** [x.com](https://x.com/bobolv235824/status/2125565638341263658)
+**模型:** [Muse Video](https://www.museaigen.com/zh/models/muse-video) · **类型:** 视频 · **比例:** `9:16` · **来源:** [x.com](https://x.com/bobolv235824/status/2125565638341263658)
 
 [![阴天窗光极近脸部移目与慢眨眼](https://img.museaigen.com/datasite/covers/42b8b723-a642-4c51-b0e6-a44f7cc2cc41.webp)](https://www.museaigen.com/zh/gallery/window-light-extreme-closeup-gaze-and-blinks)
 
@@ -29,7 +29,7 @@
 
 ### 车后座贴脸自拍憋不住捂嘴笑
 
-**类型:** 视频 · **比例:** `9:16` · **来源:** [x.com](https://x.com/bobolv235824/status/2126597141590392961)
+**模型:** [Muse Video](https://www.museaigen.com/zh/models/muse-video) · **类型:** 视频 · **比例:** `9:16` · **来源:** [x.com](https://x.com/bobolv235824/status/2126597141590392961)
 
 [![车后座贴脸自拍憋不住捂嘴笑](https://img.museaigen.com/datasite/covers/353f5799-d559-4293-a990-d519d84cd534.webp)](https://www.museaigen.com/zh/gallery/car-backseat-selfie-lean-in-shy-laugh)
 
@@ -48,7 +48,7 @@
 
 ### 渡轮窗光格纹围巾回眸特写
 
-**类型:** 视频 · **比例:** `16:9` · **来源:** [x.com](https://x.com/supereasyit/status/2115445144636023217)
+**模型:** [Muse Video](https://www.museaigen.com/zh/models/muse-video) · **类型:** 视频 · **比例:** `16:9` · **来源:** [x.com](https://x.com/supereasyit/status/2115445144636023217)
 
 [![渡轮窗光格纹围巾回眸特写](https://img.museaigen.com/datasite/covers/872237e9-48fe-464a-96b3-7f21156e4824.webp)](https://www.museaigen.com/zh/gallery/ferry-cabin-plaid-scarf-close-up-gaze)
 
@@ -67,7 +67,7 @@
 
 ### 夜间街头毛衣少女比心手势舞
 
-**类型:** 视频 · **比例:** `9:16` · **来源:** [x.com](https://x.com/hellsing00fl/status/2117456100362686619)
+**模型:** [Muse Video](https://www.museaigen.com/zh/models/muse-video) · **类型:** 视频 · **比例:** `9:16` · **来源:** [x.com](https://x.com/hellsing00fl/status/2117456100362686619)
 
 [![夜间街头毛衣少女比心手势舞](https://img.museaigen.com/datasite/covers/ed6e9205-043e-400d-8fae-aff410d1cdd4.webp)](https://www.museaigen.com/zh/gallery/night-sidewalk-playful-hand-gesture-routine)
 
@@ -86,7 +86,7 @@
 
 ### 海崖落日白帽拨发微距人像
 
-**类型:** 视频 · **比例:** `16:9` · **来源:** [x.com](https://x.com/bobolv235824/status/2128503108875768108)
+**模型:** [Muse Video](https://www.museaigen.com/zh/models/muse-video) · **类型:** 视频 · **比例:** `16:9` · **来源:** [x.com](https://x.com/bobolv235824/status/2128503108875768108)
 
 [![海崖落日白帽拨发微距人像](https://img.museaigen.com/datasite/covers/f1124ce2-5303-4d7e-9fa5-bc5d96711fd8.webp)](https://www.museaigen.com/zh/gallery/sea-cliff-sunset-white-hat-hair-tuck)
 
@@ -133,7 +133,7 @@
 
 ### 夜色露台针织衫俏皮自拍
 
-**类型:** 视频 · **比例:** `9:16` · **来源:** [x.com](https://x.com/bobolv235824/status/2128840758128169195)
+**模型:** [Muse Video](https://www.museaigen.com/zh/models/muse-video) · **类型:** 视频 · **比例:** `9:16` · **来源:** [x.com](https://x.com/bobolv235824/status/2128840758128169195)
 
 [![夜色露台针织衫俏皮自拍](https://img.museaigen.com/datasite/covers/6443eb7a-083d-4cf6-af37-f3a03e3403d2.webp)](https://www.museaigen.com/zh/gallery/night-terrace-knit-sweater-playful-selfie)
 
@@ -152,7 +152,7 @@
 
 ### 酒店客房浅绿露肩手势自拍
 
-**类型:** 视频 · **比例:** `9:16` · **来源:** [x.com](https://x.com/bobolv235824/status/2129075793821057150)
+**模型:** [Muse Video](https://www.museaigen.com/zh/models/muse-video) · **类型:** 视频 · **比例:** `9:16` · **来源:** [x.com](https://x.com/bobolv235824/status/2129075793821057150)
 
 [![酒店客房浅绿露肩手势自拍](https://img.museaigen.com/datasite/covers/95f74f66-8912-4937-b397-deca5f8de364.webp)](https://www.museaigen.com/zh/gallery/hotel-room-leaf-green-top-hand-gesture-selfie)
 
@@ -171,7 +171,7 @@
 
 ### 公园漫步日光前置自拍
 
-**类型:** 视频 · **比例:** `9:16` · **来源:** [x.com](https://x.com/lesbellachlec8/status/2128459248028012758)
+**模型:** [Muse Video](https://www.museaigen.com/zh/models/muse-video) · **类型:** 视频 · **比例:** `9:16` · **来源:** [x.com](https://x.com/lesbellachlec8/status/2128459248028012758)
 
 [![公园漫步日光前置自拍](https://img.museaigen.com/datasite/covers/7509130f-c8c1-4767-8bb1-904a699181a4.webp)](https://www.museaigen.com/zh/gallery/city-park-stroll-front-camera-selfie)
 
@@ -236,7 +236,7 @@
 
 ### 桌面手机视角
 
-**类型:** 视频 · **比例:** `3:4`
+**模型:** [Muse Video](https://www.museaigen.com/zh/models/muse-video) · **类型:** 视频 · **比例:** `3:4`
 
 [![桌面手机视角](https://img.museaigen.com/datasite/covers/11310377-c3c4-490b-ba15-541f8eb2be8c.webp)](https://www.museaigen.com/zh/gallery/phone-on-table-pov)
 
@@ -255,7 +255,7 @@
 
 ### 前置怼脸 · 娇羞律动
 
-**类型:** 视频 · **比例:** `9:16`
+**模型:** [Muse Video](https://www.museaigen.com/zh/models/muse-video) · **类型:** 视频 · **比例:** `9:16`
 
 [![前置怼脸 · 娇羞律动](https://img.museaigen.com/datasite/covers/e1a72255-0137-4b87-b71b-90b74da771dc.webp)](https://www.museaigen.com/zh/gallery/shy-rhythm)
 

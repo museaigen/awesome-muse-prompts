@@ -10,7 +10,7 @@ This collection contains **14** curated prompts.
 
 ### 1996 Dusk Corner Grocery Store
 
-**Type:** Video · **Aspect Ratio:** `16:9`
+**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `16:9`
 
 [![1996 Dusk Corner Grocery Store](https://img.museaigen.com/datasite/covers/b7f08e60-8acc-44bd-8f65-0c48cd293601.webp)](https://www.museaigen.com/gallery/1996-dusk-corner-grocery-store)
 
@@ -29,7 +29,7 @@ This collection contains **14** curated prompts.
 
 ### 1994 Summer Night CRT TV & Electric Fan
 
-**Type:** Video · **Aspect Ratio:** `16:9`
+**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `16:9`
 
 [![1994 Summer Night CRT TV & Electric Fan](https://img.museaigen.com/datasite/covers/0a2c03de-811d-4313-9b71-ce2b26966c29.webp)](https://www.museaigen.com/gallery/1994-summer-night-crt-tv-electric-fan)
 
@@ -48,7 +48,7 @@ A 1994 summer night inside an old Chinese bedroom with the overhead light off, h
 
 ### 1990s Winter Night Coal Stove & Roasted Tangerines
 
-**Type:** Video · **Aspect Ratio:** `16:9`
+**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `16:9`
 
 [![1990s Winter Night Coal Stove & Roasted Tangerines](https://img.museaigen.com/datasite/covers/d14fafa0-76d7-49d4-8334-d1b7b7bbb5c0.webp)](https://www.museaigen.com/gallery/1990s-winter-night-coal-stove-tangerines)
 
@@ -67,7 +67,7 @@ A 1990s ordinary Chinese family living room on a winter night under a low-hangin
 
 ### 1995 Courtyard Well Chilled Watermelon
 
-**Type:** Video · **Aspect Ratio:** `16:9`
+**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `16:9`
 
 [![1995 Courtyard Well Chilled Watermelon](https://img.museaigen.com/datasite/covers/bc6c4305-26cc-4e33-b6eb-f9daa3cdf6de.webp)](https://www.museaigen.com/gallery/1995-courtyard-well-chilled-watermelon)
 
@@ -86,7 +86,7 @@ A 1990s ordinary Chinese family living room on a winter night under a low-hangin
 
 ### 1999 Summer Blackout Candlelight Homework
 
-**Type:** Video · **Aspect Ratio:** `16:9`
+**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `16:9`
 
 [![1999 Summer Blackout Candlelight Homework](https://img.museaigen.com/datasite/covers/040b83c3-6f39-4ff1-a1e7-89cb571e32c3.webp)](https://www.museaigen.com/gallery/1999-summer-blackout-candlelight-homework)
 
@@ -106,7 +106,7 @@ Scene: On an old wooden desk covered in carved scratches stands a half-melted wh
 
 ### 1994 Tuning a Black-and-White TV Antenna
 
-**Type:** Video · **Aspect Ratio:** `16:9`
+**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `16:9`
 
 [![1994 Tuning a Black-and-White TV Antenna](https://img.museaigen.com/datasite/covers/949e6a51-5d6f-4620-86fd-1121b76db0a8.webp)](https://www.museaigen.com/gallery/1994-tuning-black-and-white-tv-antenna)
 
@@ -126,7 +126,7 @@ Scene: Peeling earthen walls are decorated with old New Year prints and school c
 
 ### 1995 Father's Bicycle Backseat at Dusk
 
-**Type:** Video · **Aspect Ratio:** `16:9`
+**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `16:9`
 
 [![1995 Father's Bicycle Backseat at Dusk](https://img.museaigen.com/datasite/covers/580fa258-ad3a-4f8b-a76f-5f31b2fd9ea1.webp)](https://www.museaigen.com/gallery/1995-father-bicycle-backseat-dusk)
 
@@ -146,7 +146,7 @@ Scene: A rural father in a dark-blue canvas work jacket and vintage liberation c
 
 ### 1997 Classroom Coal Stove Winter Recess
 
-**Type:** Video · **Aspect Ratio:** `16:9`
+**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `16:9`
 
 [![1997 Classroom Coal Stove Winter Recess](https://img.museaigen.com/datasite/covers/30408edc-363b-4704-831a-fb5fdbc951b1.webp)](https://www.museaigen.com/gallery/1997-classroom-coal-stove-recess)
 
@@ -166,7 +166,7 @@ Scene: Pitted concrete floor and thick frost flowers covering the windows. In th
 
 ### 2001 Small-Town Cassette & VCD Shop
 
-**Type:** Video · **Aspect Ratio:** `16:9`
+**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `16:9`
 
 [![2001 Small-Town Cassette & VCD Shop](https://img.museaigen.com/datasite/covers/c063624e-9182-4874-b494-214a7af75ca2.webp)](https://www.museaigen.com/gallery/2001-town-cassette-record-shop)
 
@@ -186,7 +186,7 @@ Scene: The weathered glass door is plastered with yellowed, curling early-2000s 
 
 ### 2004 Night Study Shared MP3 Earbuds
 
-**Type:** Video · **Aspect Ratio:** `16:9`
+**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `16:9`
 
 [![2004 Night Study Shared MP3 Earbuds](https://img.museaigen.com/datasite/covers/399c276f-5acc-4f62-8b11-3eecb4525686.webp)](https://www.museaigen.com/gallery/2004-night-study-shared-mp3-earbuds)
 
@@ -206,7 +206,7 @@ Scene: Tall stacks of worn textbooks, exam papers, and Xinhua dictionaries crowd
 
 ### 2002 Retro Town Internet Cafe Evening
 
-**Type:** Video · **Aspect Ratio:** `16:9`
+**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `16:9`
 
 [![2002 Retro Town Internet Cafe Evening](https://img.museaigen.com/datasite/covers/dec0ecf4-44fd-45a5-a4a8-cbf4c75f016a.webp)](https://www.museaigen.com/gallery/2002-retro-internet-cafe-night)
 
@@ -226,7 +226,7 @@ Scene: Two rows of bulky beige CRT monitors and yellowed PC towers line the dim 
 
 ### 1998 Frosty Morning Walk to School
 
-**Type:** Video · **Aspect Ratio:** `16:9`
+**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `16:9`
 
 [![1998 Frosty Morning Walk to School](https://img.museaigen.com/datasite/covers/274ade79-bca0-47ff-bc23-87038eba23c7.webp)](https://www.museaigen.com/gallery/1998-frosty-morning-walk-to-school)
 
@@ -246,7 +246,7 @@ Scene: The ground is hard, uneven frost-crusted frozen earth with white frost co
 
 ### 2000 Boy with Torn Umbrella in Snowy Schoolyard
 
-**Type:** Video · **Aspect Ratio:** `16:9`
+**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `16:9`
 
 [![2000 Boy with Torn Umbrella in Snowy Schoolyard](https://img.museaigen.com/datasite/covers/c87bd1df-adf2-4c82-bb0d-ef707d6444d8.webp)](https://www.museaigen.com/gallery/2000-boy-umbrella-snowy-schoolyard)
 
@@ -271,7 +271,7 @@ Background: As the boy walks through the schoolyard, a row of weathered red-bric
 
 ### 2000 Rural School Winter Snow Sweeping
 
-**Type:** Video · **Aspect Ratio:** `16:9`
+**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `16:9`
 
 [![2000 Rural School Winter Snow Sweeping](https://img.museaigen.com/datasite/covers/3b5bcb0c-58c8-49e9-8b84-dd896c64f4e8.webp)](https://www.museaigen.com/gallery/2000-rural-school-snow-sweeping)
 

@@ -10,7 +10,7 @@
 
 ### 暮色拉焦近景凝视后转身离去
 
-**类型:** 视频 · **比例:** `16:9` · **来源:** [x.com](https://x.com/bobolv235824/status/2126952398501650894)
+**模型:** [Muse Video](https://www.museaigen.com/zh/models/muse-video) · **类型:** 视频 · **比例:** `16:9` · **来源:** [x.com](https://x.com/bobolv235824/status/2126952398501650894)
 
 [![暮色拉焦近景凝视后转身离去](https://img.museaigen.com/datasite/covers/b1b76b2f-a09d-4f95-8856-c7ec1f81b342.webp)](https://www.museaigen.com/zh/gallery/twilight-rack-focus-scarf-portrait-turn-away)
 
@@ -29,7 +29,7 @@
 
 ### 手机贴脸怪相长脸歪头凝视
 
-**类型:** 视频 · **比例:** `9:16` · **来源:** [x.com](https://x.com/bobolv235824/status/2128066833123332387)
+**模型:** [Muse Video](https://www.museaigen.com/zh/models/muse-video) · **类型:** 视频 · **比例:** `9:16` · **来源:** [x.com](https://x.com/bobolv235824/status/2128066833123332387)
 
 [![手机贴脸怪相长脸歪头凝视](https://img.museaigen.com/datasite/covers/978d1a0e-8a16-4faa-a5c9-3a2a5e366194.webp)](https://www.museaigen.com/zh/gallery/close-up-elongated-face-deadpan-stare)
 
@@ -104,7 +104,7 @@
 
 ### 夜路手机补光开衫少女街拍
 
-**类型:** 视频 · **比例:** `9:16`
+**模型:** [Muse Video](https://www.museaigen.com/zh/models/muse-video) · **类型:** 视频 · **比例:** `9:16`
 
 [![夜路手机补光开衫少女街拍](https://img.museaigen.com/datasite/covers/c816a2d2-759c-4a96-b7cb-8437af03c82b.webp)](https://www.museaigen.com/zh/gallery/night-road-handheld-cardigan-portrait)
 
@@ -123,7 +123,7 @@
 
 ### 秀场闪光灯高冷质感怼脸抓拍
 
-**类型:** 视频 · **比例:** `9:16` · **来源:** [x.com](https://x.com/leaf_sanren/status/2105645639703183753)
+**模型:** [Muse Video](https://www.museaigen.com/zh/models/muse-video) · **类型:** 视频 · **比例:** `9:16` · **来源:** [x.com](https://x.com/leaf_sanren/status/2105645639703183753)
 
 [![秀场闪光灯高冷质感怼脸抓拍](https://img.museaigen.com/datasite/covers/d69c1e33-807e-4a61-a11d-20b02613f537.webp)](https://www.museaigen.com/zh/gallery/auto-show-flash-close-up-fashion-portrait)
 
@@ -142,7 +142,7 @@
 
 ### 灰蓝眼眸至烈焰红唇微距特写
 
-**类型:** 视频 · **比例:** `9:16` · **来源:** [x.com](https://x.com/bobolv235824/status/2128119887948329117)
+**模型:** [Muse Video](https://www.museaigen.com/zh/models/muse-video) · **类型:** 视频 · **比例:** `9:16` · **来源:** [x.com](https://x.com/bobolv235824/status/2128119887948329117)
 
 [![灰蓝眼眸至烈焰红唇微距特写](https://img.museaigen.com/datasite/covers/5179ca70-acc7-4ccb-ad4a-4d39bfe242dd.webp)](https://www.museaigen.com/zh/gallery/macro-beauty-eye-to-red-lips)
 

@@ -29,7 +29,7 @@
 
 ### 暮色拉焦近景凝视后转身离去
 
-**类型:** 视频 · **比例:** `16:9` · **来源:** [x.com](https://x.com/bobolv235824/status/2126952398501650894)
+**模型:** [Muse Video](https://www.museaigen.com/zh/models/muse-video) · **类型:** 视频 · **比例:** `16:9` · **来源:** [x.com](https://x.com/bobolv235824/status/2126952398501650894)
 
 [![暮色拉焦近景凝视后转身离去](https://img.museaigen.com/datasite/covers/b1b76b2f-a09d-4f95-8856-c7ec1f81b342.webp)](https://www.museaigen.com/zh/gallery/twilight-rack-focus-scarf-portrait-turn-away)
 
@@ -46,7 +46,7 @@
 
 ### 手机贴脸怪相长脸歪头凝视
 
-**类型:** 视频 · **比例:** `9:16` · **来源:** [x.com](https://x.com/bobolv235824/status/2128066833123332387)
+**模型:** [Muse Video](https://www.museaigen.com/zh/models/muse-video) · **类型:** 视频 · **比例:** `9:16` · **来源:** [x.com](https://x.com/bobolv235824/status/2128066833123332387)
 
 [![手机贴脸怪相长脸歪头凝视](https://img.museaigen.com/datasite/covers/978d1a0e-8a16-4faa-a5c9-3a2a5e366194.webp)](https://www.museaigen.com/zh/gallery/close-up-elongated-face-deadpan-stare)
 
@@ -119,7 +119,7 @@
 
 ### 夜路手机补光开衫少女街拍
 
-**类型:** 视频 · **比例:** `9:16`
+**模型:** [Muse Video](https://www.museaigen.com/zh/models/muse-video) · **类型:** 视频 · **比例:** `9:16`
 
 [![夜路手机补光开衫少女街拍](https://img.museaigen.com/datasite/covers/c816a2d2-759c-4a96-b7cb-8437af03c82b.webp)](https://www.museaigen.com/zh/gallery/night-road-handheld-cardigan-portrait)
 
@@ -146,7 +146,7 @@
 
 ### 阴天窗光极近脸部移目与慢眨眼
 
-**类型:** 视频 · **比例:** `9:16` · **来源:** [x.com](https://x.com/bobolv235824/status/2125565638341263658)
+**模型:** [Muse Video](https://www.museaigen.com/zh/models/muse-video) · **类型:** 视频 · **比例:** `9:16` · **来源:** [x.com](https://x.com/bobolv235824/status/2125565638341263658)
 
 [![阴天窗光极近脸部移目与慢眨眼](https://img.museaigen.com/datasite/covers/42b8b723-a642-4c51-b0e6-a44f7cc2cc41.webp)](https://www.museaigen.com/zh/gallery/window-light-extreme-closeup-gaze-and-blinks)
 
@@ -163,7 +163,7 @@
 
 ### 车后座贴脸自拍憋不住捂嘴笑
 
-**类型:** 视频 · **比例:** `9:16` · **来源:** [x.com](https://x.com/bobolv235824/status/2126597141590392961)
+**模型:** [Muse Video](https://www.museaigen.com/zh/models/muse-video) · **类型:** 视频 · **比例:** `9:16` · **来源:** [x.com](https://x.com/bobolv235824/status/2126597141590392961)
 
 [![车后座贴脸自拍憋不住捂嘴笑](https://img.museaigen.com/datasite/covers/353f5799-d559-4293-a990-d519d84cd534.webp)](https://www.museaigen.com/zh/gallery/car-backseat-selfie-lean-in-shy-laugh)
 
@@ -180,7 +180,7 @@
 
 ### 渡轮窗光格纹围巾回眸特写
 
-**类型:** 视频 · **比例:** `16:9` · **来源:** [x.com](https://x.com/supereasyit/status/2115445144636023217)
+**模型:** [Muse Video](https://www.museaigen.com/zh/models/muse-video) · **类型:** 视频 · **比例:** `16:9` · **来源:** [x.com](https://x.com/supereasyit/status/2115445144636023217)
 
 [![渡轮窗光格纹围巾回眸特写](https://img.museaigen.com/datasite/covers/872237e9-48fe-464a-96b3-7f21156e4824.webp)](https://www.museaigen.com/zh/gallery/ferry-cabin-plaid-scarf-close-up-gaze)
 
@@ -207,7 +207,7 @@
 
 ### 女友撒娇亲昵手机 POV
 
-**类型:** 视频 · **比例:** `9:16`
+**模型:** [Muse Video](https://www.museaigen.com/zh/models/muse-video) · **类型:** 视频 · **比例:** `9:16`
 
 [![女友撒娇亲昵手机 POV](https://img.museaigen.com/datasite/covers/e04c3e72-97e9-4864-a07a-ecac715141cb.webp)](https://www.museaigen.com/zh/gallery/playful-girlfriend-handheld-pov)
 
@@ -224,7 +224,7 @@
 
 ### 夜雪街头扬雪甩发跟拍
 
-**类型:** 视频 · **比例:** `9:16` · **来源:** [x.com](https://x.com/bobolv235824/status/2129066120250531929)
+**模型:** [Muse Video](https://www.museaigen.com/zh/models/muse-video) · **类型:** 视频 · **比例:** `9:16` · **来源:** [x.com](https://x.com/bobolv235824/status/2129066120250531929)
 
 [![夜雪街头扬雪甩发跟拍](https://img.museaigen.com/datasite/covers/a4c45bed-424e-47a9-9e84-bb10d680c1e5.webp)](https://www.museaigen.com/zh/gallery/night-snow-street-blonde-hair-toss-follow-cam)
 
@@ -241,7 +241,7 @@
 
 ### 天台晚风日落约定男友 POV
 
-**类型:** 视频 · **比例:** `9:16` · **来源:** [x.com](https://x.com/7998l201/status/2107296871043744175)
+**模型:** [Muse Video](https://www.museaigen.com/zh/models/muse-video) · **类型:** 视频 · **比例:** `9:16` · **来源:** [x.com](https://x.com/7998l201/status/2107296871043744175)
 
 [![天台晚风日落约定男友 POV](https://img.museaigen.com/datasite/covers/55f7bc65-0fe8-4dc2-b79d-96b6729336a4.webp)](https://www.museaigen.com/zh/gallery/windy-rooftop-sunset-promise-pov)
 
@@ -268,7 +268,7 @@
 
 ### 1996 黄昏街角小卖部
 
-**类型:** 视频 · **比例:** `16:9`
+**模型:** [Muse Video](https://www.museaigen.com/zh/models/muse-video) · **类型:** 视频 · **比例:** `16:9`
 
 [![1996 黄昏街角小卖部](https://img.museaigen.com/datasite/covers/b7f08e60-8acc-44bd-8f65-0c48cd293601.webp)](https://www.museaigen.com/zh/gallery/1996-dusk-corner-grocery-store)
 
@@ -285,7 +285,7 @@
 
 ### 1994 夏夜老电视与铁壳风扇
 
-**类型:** 视频 · **比例:** `16:9`
+**模型:** [Muse Video](https://www.museaigen.com/zh/models/muse-video) · **类型:** 视频 · **比例:** `16:9`
 
 [![1994 夏夜老电视与铁壳风扇](https://img.museaigen.com/datasite/covers/0a2c03de-811d-4313-9b71-ce2b26966c29.webp)](https://www.museaigen.com/zh/gallery/1994-summer-night-crt-tv-electric-fan)
 
@@ -302,7 +302,7 @@
 
 ### 1990s 冬夜煤炉烤橘子与红薯
 
-**类型:** 视频 · **比例:** `16:9`
+**模型:** [Muse Video](https://www.museaigen.com/zh/models/muse-video) · **类型:** 视频 · **比例:** `16:9`
 
 [![1990s 冬夜煤炉烤橘子与红薯](https://img.museaigen.com/datasite/covers/d14fafa0-76d7-49d4-8334-d1b7b7bbb5c0.webp)](https://www.museaigen.com/zh/gallery/1990s-winter-night-coal-stove-tangerines)
 
@@ -325,7 +325,7 @@
 
 ### 海边微风白围巾轻扬拢发背影
 
-**类型:** 视频 · **比例:** `9:16` · **来源:** [x.com](https://x.com/bobolv235824/status/2127265472378986561)
+**模型:** [Muse Video](https://www.museaigen.com/zh/models/muse-video) · **类型:** 视频 · **比例:** `9:16` · **来源:** [x.com](https://x.com/bobolv235824/status/2127265472378986561)
 
 [![海边微风白围巾轻扬拢发背影](https://img.museaigen.com/datasite/covers/480acc28-0d7c-4178-ac73-f8ee71549776.webp)](https://www.museaigen.com/zh/gallery/windswept-beach-white-scarf-hair-tuck)
 
@@ -399,7 +399,7 @@
 
 ### 港风夜市抽帧急奔频频回头
 
-**类型:** 视频 · **比例:** `16:9`
+**模型:** [Muse Video](https://www.museaigen.com/zh/models/muse-video) · **类型:** 视频 · **比例:** `16:9`
 
 [![港风夜市抽帧急奔频频回头](https://img.museaigen.com/datasite/covers/d106cc8d-f191-4320-9214-13ae13903ffc.webp)](https://www.museaigen.com/zh/gallery/hong-kong-night-market-step-printed-escape)
 
@@ -436,7 +436,7 @@
 
 ### 蓝调雪场白衣单板腾空横滑
 
-**类型:** 视频 · **比例:** `9:16` · **来源:** [x.com](https://x.com/bobolv235824/status/2128867528885826001)
+**模型:** [Muse Video](https://www.museaigen.com/zh/models/muse-video) · **类型:** 视频 · **比例:** `9:16` · **来源:** [x.com](https://x.com/bobolv235824/status/2128867528885826001)
 
 [![蓝调雪场白衣单板腾空横滑](https://img.museaigen.com/datasite/covers/4a2e6254-9da0-4374-870d-cf7b8c7e174f.webp)](https://www.museaigen.com/zh/gallery/blue-hour-white-suit-snowboarder-carve-jump)
 
@@ -453,7 +453,7 @@
 
 ### 复古渡轮舷窗粉发海风随拍
 
-**类型:** 视频 · **比例:** `1:1` · **来源:** [x.com](https://x.com/bobolv235824/status/2128877695782281657)
+**模型:** [Muse Video](https://www.museaigen.com/zh/models/muse-video) · **类型:** 视频 · **比例:** `1:1` · **来源:** [x.com](https://x.com/bobolv235824/status/2128877695782281657)
 
 [![复古渡轮舷窗粉发海风随拍](https://img.museaigen.com/datasite/covers/76d5e227-808e-4be9-85a1-dfb96f3797a7.webp)](https://www.museaigen.com/zh/gallery/retro-ferry-porthole-pink-hair-breeze-cinematic)
 
@@ -470,7 +470,7 @@
 
 ### 云端蒙纱
 
-**类型:** 视频 · **比例:** `16:9`
+**模型:** [Muse Video](https://www.museaigen.com/zh/models/muse-video) · **类型:** 视频 · **比例:** `16:9`
 
 [![云端蒙纱](https://img.museaigen.com/datasite/covers/c520adee-30b9-46c9-85b2-01c0ea005dec.webp)](https://www.museaigen.com/zh/gallery/veiled-on-the-clouds)
 
@@ -515,7 +515,7 @@
 
 ### 竖版海报概念
 
-**类型:** 图片 · **比例:** `9:16`
+**模型:** [Muse Image](https://www.museaigen.com/zh/models/muse-image) · **类型:** 图片 · **比例:** `9:16`
 
 [![竖版海报概念](https://img.museaigen.com/datasite/covers/6cfea24b-6a6e-4836-915c-bef8a1e8d534.webp)](https://www.museaigen.com/zh/gallery/vertical-poster-concept)
 
@@ -532,7 +532,7 @@
 
 ### 古典肖像感
 
-**类型:** 图片 · **比例:** `1:1`
+**模型:** [Muse Image](https://www.museaigen.com/zh/models/muse-image) · **类型:** 图片 · **比例:** `1:1`
 
 [![古典肖像感](https://img.museaigen.com/datasite/covers/0fd2a995-0505-4edd-b403-292f7ad248ac.webp)](https://www.museaigen.com/zh/gallery/old-master-portrait-look)
 
@@ -551,7 +551,7 @@
 
 ### 文艺复兴古典肖像
 
-**类型:** 图片 · **比例:** `1:1`
+**模型:** [Muse Image](https://www.museaigen.com/zh/models/muse-image) · **类型:** 图片 · **比例:** `1:1`
 
 [![文艺复兴古典肖像](https://img.museaigen.com/datasite/covers/8afb3b8b-b384-4d10-925c-e60571f4c46e.webp)](https://www.museaigen.com/zh/gallery/renaissance-portrait)
 
@@ -568,7 +568,7 @@
 
 ### 橡皮泥黏土动画风
 
-**类型:** 图片 · **比例:** `1:1`
+**模型:** [Muse Image](https://www.museaigen.com/zh/models/muse-image) · **类型:** 图片 · **比例:** `1:1`
 
 [![橡皮泥黏土动画风](https://img.museaigen.com/datasite/covers/59a01b7e-a2e4-4c81-9c94-e880896c5eca.webp)](https://www.museaigen.com/zh/gallery/claymation-character)
 
@@ -585,7 +585,7 @@
 
 ### 与30年后的自己合影
 
-**类型:** 图片 · **比例:** `1:1`
+**模型:** [Muse Image](https://www.museaigen.com/zh/models/muse-image) · **类型:** 图片 · **比例:** `1:1`
 
 [![与30年后的自己合影](https://img.museaigen.com/datasite/covers/20f089aa-d64b-43de-ab12-8aa60bf879fe.webp)](https://www.museaigen.com/zh/gallery/photo-with-my-future-self)
 
@@ -602,7 +602,7 @@
 
 ### 渡轮窗光 · 忧郁回眸
 
-**类型:** 视频 · **比例:** `16:9`
+**模型:** [Muse Video](https://www.museaigen.com/zh/models/muse-video) · **类型:** 视频 · **比例:** `16:9`
 
 [![渡轮窗光 · 忧郁回眸](https://img.museaigen.com/datasite/covers/606520ab-337b-48e3-a603-e3f89b47633b.webp)](https://www.museaigen.com/zh/gallery/ferry-window-light)
 
@@ -619,7 +619,7 @@
 
 ### 贴脸近聊 · 想你了没
 
-**类型:** 视频 · **比例:** `9:16`
+**模型:** [Muse Video](https://www.museaigen.com/zh/models/muse-video) · **类型:** 视频 · **比例:** `9:16`
 
 [![贴脸近聊 · 想你了没](https://img.museaigen.com/datasite/covers/dc784492-4111-4563-961b-6430bfbdf87e.webp)](https://www.museaigen.com/zh/gallery/close-up-chat)
 
@@ -661,7 +661,7 @@
 
 ### 口红电商图
 
-**类型:** 图片 · **比例:** `9:16`
+**模型:** [Muse Image](https://www.museaigen.com/zh/models/muse-image) · **类型:** 图片 · **比例:** `9:16`
 
 [![口红电商图](https://img.museaigen.com/datasite/covers/ffb74b5c-9d7d-4e87-b95e-3a006c1a8a91.webp)](https://www.museaigen.com/zh/gallery/lipstick-e-commerce)
 

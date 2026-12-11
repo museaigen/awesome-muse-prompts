@@ -10,7 +10,7 @@ This collection contains **10** curated prompts.
 
 ### Window-Light Extreme Close-Up Gaze and Blinks
 
-**Type:** Video · **Aspect Ratio:** `9:16` · **Source:** [x.com](https://x.com/bobolv235824/status/2125565638341263658)
+**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `9:16` · **Source:** [x.com](https://x.com/bobolv235824/status/2125565638341263658)
 
 [![Window-Light Extreme Close-Up Gaze and Blinks](https://img.museaigen.com/datasite/covers/42b8b723-a642-4c51-b0e6-a44f7cc2cc41.webp)](https://www.museaigen.com/gallery/window-light-extreme-closeup-gaze-and-blinks)
 
@@ -29,7 +29,7 @@ Prompt: Generate a video with a strict duration of 9.00 seconds and lifelike rea
 
 ### Car Backseat Selfie Lean-In and Shy Laugh
 
-**Type:** Video · **Aspect Ratio:** `9:16` · **Source:** [x.com](https://x.com/bobolv235824/status/2126597141590392961)
+**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `9:16` · **Source:** [x.com](https://x.com/bobolv235824/status/2126597141590392961)
 
 [![Car Backseat Selfie Lean-In and Shy Laugh](https://img.museaigen.com/datasite/covers/353f5799-d559-4293-a990-d519d84cd534.webp)](https://www.museaigen.com/gallery/car-backseat-selfie-lean-in-shy-laugh)
 
@@ -48,7 +48,7 @@ Generate a strict 10-second, 9:16 vertical, 24fps photorealistic front-facing ph
 
 ### Ferry Cabin Plaid Scarf Over-Shoulder Gaze
 
-**Type:** Video · **Aspect Ratio:** `16:9` · **Source:** [x.com](https://x.com/supereasyit/status/2115445144636023217)
+**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `16:9` · **Source:** [x.com](https://x.com/supereasyit/status/2115445144636023217)
 
 [![Ferry Cabin Plaid Scarf Over-Shoulder Gaze](https://img.museaigen.com/datasite/covers/872237e9-48fe-464a-96b3-7f21156e4824.webp)](https://www.museaigen.com/gallery/ferry-cabin-plaid-scarf-close-up-gaze)
 
@@ -70,7 +70,7 @@ Handheld camera feel, 4k, photorealistic, cinematic lighting, moody color gradin
 
 ### Night Sidewalk Playful Hand Gesture Routine
 
-**Type:** Video · **Aspect Ratio:** `9:16` · **Source:** [x.com](https://x.com/hellsing00fl/status/2117456100362686619)
+**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `9:16` · **Source:** [x.com](https://x.com/hellsing00fl/status/2117456100362686619)
 
 [![Night Sidewalk Playful Hand Gesture Routine](https://img.museaigen.com/datasite/covers/ed6e9205-043e-400d-8fae-aff410d1cdd4.webp)](https://www.museaigen.com/gallery/night-sidewalk-playful-hand-gesture-routine)
 
@@ -89,7 +89,7 @@ Create a 10-second, 9:16 vertical realistic nighttime street hand-gesture video,
 
 ### Sunset Sea Cliff White Hat Hair Tuck
 
-**Type:** Video · **Aspect Ratio:** `16:9` · **Source:** [x.com](https://x.com/bobolv235824/status/2128503108875768108)
+**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `16:9` · **Source:** [x.com](https://x.com/bobolv235824/status/2128503108875768108)
 
 [![Sunset Sea Cliff White Hat Hair Tuck](https://img.museaigen.com/datasite/covers/f1124ce2-5303-4d7e-9fa5-bc5d96711fd8.webp)](https://www.museaigen.com/gallery/sea-cliff-sunset-white-hat-hair-tuck)
 
@@ -136,7 +136,7 @@ Accompanied by short background music starting immediately at a steady volume an
 
 ### Night Terrace Playful Gesture Selfie
 
-**Type:** Video · **Aspect Ratio:** `9:16` · **Source:** [x.com](https://x.com/bobolv235824/status/2128840758128169195)
+**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `9:16` · **Source:** [x.com](https://x.com/bobolv235824/status/2128840758128169195)
 
 [![Night Terrace Playful Gesture Selfie](https://img.museaigen.com/datasite/covers/6443eb7a-083d-4cf6-af37-f3a03e3403d2.webp)](https://www.museaigen.com/gallery/night-terrace-knit-sweater-playful-selfie)
 
@@ -205,7 +205,7 @@ Every movement draws natural momentum from the previous pose: chin-rest to forwa
 
 ### Hotel Room Hand Gesture Dance Selfie
 
-**Type:** Video · **Aspect Ratio:** `9:16` · **Source:** [x.com](https://x.com/bobolv235824/status/2129075793821057150)
+**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `9:16` · **Source:** [x.com](https://x.com/bobolv235824/status/2129075793821057150)
 
 [![Hotel Room Hand Gesture Dance Selfie](https://img.museaigen.com/datasite/covers/95f74f66-8912-4937-b397-deca5f8de364.webp)](https://www.museaigen.com/gallery/hotel-room-leaf-green-top-hand-gesture-selfie)
 
@@ -304,7 +304,7 @@ Verify alignment checkpoints at F036 medium shot, F061 single-eye wink, F124 cro
 
 ### Sunny City Park Stroll Selfie
 
-**Type:** Video · **Aspect Ratio:** `9:16` · **Source:** [x.com](https://x.com/lesbellachlec8/status/2128459248028012758)
+**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `9:16` · **Source:** [x.com](https://x.com/lesbellachlec8/status/2128459248028012758)
 
 [![Sunny City Park Stroll Selfie](https://img.museaigen.com/datasite/covers/7509130f-c8c1-4767-8bb1-904a699181a4.webp)](https://www.museaigen.com/gallery/city-park-stroll-front-camera-selfie)
 
@@ -369,7 +369,7 @@ Keep the exact same face across extreme close-up, left profile, right profile, a
 
 ### Phone-on-Table POV
 
-**Type:** Video · **Aspect Ratio:** `3:4`
+**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `3:4`
 
 [![Phone-on-Table POV](https://img.museaigen.com/datasite/covers/11310377-c3c4-490b-ba15-541f8eb2be8c.webp)](https://www.museaigen.com/gallery/phone-on-table-pov)
 
@@ -388,7 +388,7 @@ The perspective is the camera itself on the smartphone placed on the table. Init
 
 ### Shy Rhythm
 
-**Type:** Video · **Aspect Ratio:** `9:16`
+**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `9:16`
 
 [![Shy Rhythm](https://img.museaigen.com/datasite/covers/e1a72255-0137-4b87-b71b-90b74da771dc.webp)](https://www.museaigen.com/gallery/shy-rhythm)
 

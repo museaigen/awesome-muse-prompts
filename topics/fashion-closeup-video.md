@@ -10,7 +10,7 @@ This collection contains **5** curated prompts.
 
 ### Twilight Rack-Focus Portrait Turning Away
 
-**Type:** Video · **Aspect Ratio:** `16:9` · **Source:** [x.com](https://x.com/bobolv235824/status/2126952398501650894)
+**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `16:9` · **Source:** [x.com](https://x.com/bobolv235824/status/2126952398501650894)
 
 [![Twilight Rack-Focus Portrait Turning Away](https://img.museaigen.com/datasite/covers/b1b76b2f-a09d-4f95-8856-c7ec1f81b342.webp)](https://www.museaigen.com/gallery/twilight-rack-focus-scarf-portrait-turn-away)
 
@@ -29,7 +29,7 @@ Feed the reference image as the actual starting frame for image-to-video, lockin
 
 ### Close-Up Elongated Face Deadpan Tilt Stare
 
-**Type:** Video · **Aspect Ratio:** `9:16` · **Source:** [x.com](https://x.com/bobolv235824/status/2128066833123332387)
+**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `9:16` · **Source:** [x.com](https://x.com/bobolv235824/status/2128066833123332387)
 
 [![Close-Up Elongated Face Deadpan Tilt Stare](https://img.museaigen.com/datasite/covers/978d1a0e-8a16-4faa-a5c9-3a2a5e366194.webp)](https://www.museaigen.com/gallery/close-up-elongated-face-deadpan-stare)
 
@@ -104,7 +104,7 @@ Beauty-filter slim-face template, delicate pointed chin, short philtrum, small u
 
 ### Night Street Handheld Cardigan Portrait
 
-**Type:** Video · **Aspect Ratio:** `9:16`
+**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `9:16`
 
 [![Night Street Handheld Cardigan Portrait](https://img.museaigen.com/datasite/covers/c816a2d2-759c-4a96-b7cb-8437af03c82b.webp)](https://www.museaigen.com/gallery/night-road-handheld-cardigan-portrait)
 
@@ -123,7 +123,7 @@ Create a 10-second, 9:16 vertical realistic nighttime street portrait video, gen
 
 ### Fashion Event Flash Extreme Close-Up
 
-**Type:** Video · **Aspect Ratio:** `9:16` · **Source:** [x.com](https://x.com/leaf_sanren/status/2105645639703183753)
+**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `9:16` · **Source:** [x.com](https://x.com/leaf_sanren/status/2105645639703183753)
 
 [![Fashion Event Flash Extreme Close-Up](https://img.museaigen.com/datasite/covers/d69c1e33-807e-4a61-a11d-20b02613f537.webp)](https://www.museaigen.com/gallery/auto-show-flash-close-up-fashion-portrait)
 
@@ -142,7 +142,7 @@ Generate this video: Create a 15-second, 9:16 vertical, ultra-HD 4K, 30fps cinem
 
 ### Macro Beauty Eye to Fiery Red Lips
 
-**Type:** Video · **Aspect Ratio:** `9:16` · **Source:** [x.com](https://x.com/bobolv235824/status/2128119887948329117)
+**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `9:16` · **Source:** [x.com](https://x.com/bobolv235824/status/2128119887948329117)
 
 [![Macro Beauty Eye to Fiery Red Lips](https://img.museaigen.com/datasite/covers/5179ca70-acc7-4ccb-ad4a-4d39bfe242dd.webp)](https://www.museaigen.com/gallery/macro-beauty-eye-to-red-lips)
 

@@ -10,7 +10,7 @@
 
 ### 1996 黄昏街角小卖部
 
-**类型:** 视频 · **比例:** `16:9`
+**模型:** [Muse Video](https://www.museaigen.com/zh/models/muse-video) · **类型:** 视频 · **比例:** `16:9`
 
 [![1996 黄昏街角小卖部](https://img.museaigen.com/datasite/covers/b7f08e60-8acc-44bd-8f65-0c48cd293601.webp)](https://www.museaigen.com/zh/gallery/1996-dusk-corner-grocery-store)
 
@@ -29,7 +29,7 @@
 
 ### 1994 夏夜老电视与铁壳风扇
 
-**类型:** 视频 · **比例:** `16:9`
+**模型:** [Muse Video](https://www.museaigen.com/zh/models/muse-video) · **类型:** 视频 · **比例:** `16:9`
 
 [![1994 夏夜老电视与铁壳风扇](https://img.museaigen.com/datasite/covers/0a2c03de-811d-4313-9b71-ce2b26966c29.webp)](https://www.museaigen.com/zh/gallery/1994-summer-night-crt-tv-electric-fan)
 
@@ -48,7 +48,7 @@
 
 ### 1990s 冬夜煤炉烤橘子与红薯
 
-**类型:** 视频 · **比例:** `16:9`
+**模型:** [Muse Video](https://www.museaigen.com/zh/models/muse-video) · **类型:** 视频 · **比例:** `16:9`
 
 [![1990s 冬夜煤炉烤橘子与红薯](https://img.museaigen.com/datasite/covers/d14fafa0-76d7-49d4-8334-d1b7b7bbb5c0.webp)](https://www.museaigen.com/zh/gallery/1990s-winter-night-coal-stove-tangerines)
 
@@ -67,7 +67,7 @@
 
 ### 1995 老院井水冰镇西瓜
 
-**类型:** 视频 · **比例:** `16:9`
+**模型:** [Muse Video](https://www.museaigen.com/zh/models/muse-video) · **类型:** 视频 · **比例:** `16:9`
 
 [![1995 老院井水冰镇西瓜](https://img.museaigen.com/datasite/covers/bc6c4305-26cc-4e33-b6eb-f9daa3cdf6de.webp)](https://www.museaigen.com/zh/gallery/1995-courtyard-well-chilled-watermelon)
 
@@ -86,7 +86,7 @@
 
 ### 1999 夏夜停电烛光写作业
 
-**类型:** 视频 · **比例:** `16:9`
+**模型:** [Muse Video](https://www.museaigen.com/zh/models/muse-video) · **类型:** 视频 · **比例:** `16:9`
 
 [![1999 夏夜停电烛光写作业](https://img.museaigen.com/datasite/covers/040b83c3-6f39-4ff1-a1e7-89cb571e32c3.webp)](https://www.museaigen.com/zh/gallery/1999-summer-blackout-candlelight-homework)
 
@@ -106,7 +106,7 @@
 
 ### 1994 冬夜拍打黑白电视调天线
 
-**类型:** 视频 · **比例:** `16:9`
+**模型:** [Muse Video](https://www.museaigen.com/zh/models/muse-video) · **类型:** 视频 · **比例:** `16:9`
 
 [![1994 冬夜拍打黑白电视调天线](https://img.museaigen.com/datasite/covers/949e6a51-5d6f-4620-86fd-1121b76db0a8.webp)](https://www.museaigen.com/zh/gallery/1994-tuning-black-and-white-tv-antenna)
 
@@ -126,7 +126,7 @@
 
 ### 1995 父亲二八大杠后座归途
 
-**类型:** 视频 · **比例:** `16:9`
+**模型:** [Muse Video](https://www.museaigen.com/zh/models/muse-video) · **类型:** 视频 · **比例:** `16:9`
 
 [![1995 父亲二八大杠后座归途](https://img.museaigen.com/datasite/covers/580fa258-ad3a-4f8b-a76f-5f31b2fd9ea1.webp)](https://www.museaigen.com/zh/gallery/1995-father-bicycle-backseat-dusk)
 
@@ -146,7 +146,7 @@
 
 ### 1997 冬日教室围炉烤红薯
 
-**类型:** 视频 · **比例:** `16:9`
+**模型:** [Muse Video](https://www.museaigen.com/zh/models/muse-video) · **类型:** 视频 · **比例:** `16:9`
 
 [![1997 冬日教室围炉烤红薯](https://img.museaigen.com/datasite/covers/30408edc-363b-4704-831a-fb5fdbc951b1.webp)](https://www.museaigen.com/zh/gallery/1997-classroom-coal-stove-recess)
 
@@ -166,7 +166,7 @@
 
 ### 2001 小镇午后老音像店
 
-**类型:** 视频 · **比例:** `16:9`
+**模型:** [Muse Video](https://www.museaigen.com/zh/models/muse-video) · **类型:** 视频 · **比例:** `16:9`
 
 [![2001 小镇午后老音像店](https://img.museaigen.com/datasite/covers/c063624e-9182-4874-b494-214a7af75ca2.webp)](https://www.museaigen.com/zh/gallery/2001-town-cassette-record-shop)
 
@@ -186,7 +186,7 @@
 
 ### 2004 晚自习同桌共听 MP3
 
-**类型:** 视频 · **比例:** `16:9`
+**模型:** [Muse Video](https://www.museaigen.com/zh/models/muse-video) · **类型:** 视频 · **比例:** `16:9`
 
 [![2004 晚自习同桌共听 MP3](https://img.museaigen.com/datasite/covers/399c276f-5acc-4f62-8b11-3eecb4525686.webp)](https://www.museaigen.com/zh/gallery/2004-night-study-shared-mp3-earbuds)
 
@@ -206,7 +206,7 @@
 
 ### 2002 乡镇昏暗网吧傍晚
 
-**类型:** 视频 · **比例:** `16:9`
+**模型:** [Muse Video](https://www.museaigen.com/zh/models/muse-video) · **类型:** 视频 · **比例:** `16:9`
 
 [![2002 乡镇昏暗网吧傍晚](https://img.museaigen.com/datasite/covers/dec0ecf4-44fd-45a5-a4a8-cbf4c75f016a.webp)](https://www.museaigen.com/zh/gallery/2002-retro-internet-cafe-night)
 
@@ -226,7 +226,7 @@
 
 ### 1998 霜冻清晨独行上学路
 
-**类型:** 视频 · **比例:** `16:9`
+**模型:** [Muse Video](https://www.museaigen.com/zh/models/muse-video) · **类型:** 视频 · **比例:** `16:9`
 
 [![1998 霜冻清晨独行上学路](https://img.museaigen.com/datasite/covers/274ade79-bca0-47ff-bc23-87038eba23c7.webp)](https://www.museaigen.com/zh/gallery/1998-frosty-morning-walk-to-school)
 
@@ -246,7 +246,7 @@
 
 ### 2000 雪晨撑破伞的小男孩
 
-**类型:** 视频 · **比例:** `16:9`
+**模型:** [Muse Video](https://www.museaigen.com/zh/models/muse-video) · **类型:** 视频 · **比例:** `16:9`
 
 [![2000 雪晨撑破伞的小男孩](https://img.museaigen.com/datasite/covers/c87bd1df-adf2-4c82-bb0d-ef707d6444d8.webp)](https://www.museaigen.com/zh/gallery/2000-boy-umbrella-snowy-schoolyard)
 
@@ -271,7 +271,7 @@
 
 ### 2000 农村小学冬晨扫雪
 
-**类型:** 视频 · **比例:** `16:9`
+**模型:** [Muse Video](https://www.museaigen.com/zh/models/muse-video) · **类型:** 视频 · **比例:** `16:9`
 
 [![2000 农村小学冬晨扫雪](https://img.museaigen.com/datasite/covers/3b5bcb0c-58c8-49e9-8b84-dd896c64f4e8.webp)](https://www.museaigen.com/zh/gallery/2000-rural-school-snow-sweeping)
 

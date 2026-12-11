@@ -10,7 +10,7 @@
 
 ### 女友撒娇亲昵手机 POV
 
-**类型:** 视频 · **比例:** `9:16`
+**模型:** [Muse Video](https://www.museaigen.com/zh/models/muse-video) · **类型:** 视频 · **比例:** `9:16`
 
 [![女友撒娇亲昵手机 POV](https://img.museaigen.com/datasite/covers/e04c3e72-97e9-4864-a07a-ecac715141cb.webp)](https://www.museaigen.com/zh/gallery/playful-girlfriend-handheld-pov)
 
@@ -29,7 +29,7 @@
 
 ### 夜雪街头扬雪甩发跟拍
 
-**类型:** 视频 · **比例:** `9:16` · **来源:** [x.com](https://x.com/bobolv235824/status/2129066120250531929)
+**模型:** [Muse Video](https://www.museaigen.com/zh/models/muse-video) · **类型:** 视频 · **比例:** `9:16` · **来源:** [x.com](https://x.com/bobolv235824/status/2129066120250531929)
 
 [![夜雪街头扬雪甩发跟拍](https://img.museaigen.com/datasite/covers/a4c45bed-424e-47a9-9e84-bb10d680c1e5.webp)](https://www.museaigen.com/zh/gallery/night-snow-street-blonde-hair-toss-follow-cam)
 
@@ -48,7 +48,7 @@
 
 ### 天台晚风日落约定男友 POV
 
-**类型:** 视频 · **比例:** `9:16` · **来源:** [x.com](https://x.com/7998l201/status/2107296871043744175)
+**模型:** [Muse Video](https://www.museaigen.com/zh/models/muse-video) · **类型:** 视频 · **比例:** `9:16` · **来源:** [x.com](https://x.com/7998l201/status/2107296871043744175)
 
 [![天台晚风日落约定男友 POV](https://img.museaigen.com/datasite/covers/55f7bc65-0fe8-4dc2-b79d-96b6729336a4.webp)](https://www.museaigen.com/zh/gallery/windy-rooftop-sunset-promise-pov)
 
@@ -67,7 +67,7 @@
 
 ### 天台落日环腰抱男友 POV
 
-**类型:** 视频 · **比例:** `9:16` · **来源:** [x.com](https://x.com/7998l201/status/2106978313550102814)
+**模型:** [Muse Video](https://www.museaigen.com/zh/models/muse-video) · **类型:** 视频 · **比例:** `9:16` · **来源:** [x.com](https://x.com/7998l201/status/2106978313550102814)
 
 [![天台落日环腰抱男友 POV](https://img.museaigen.com/datasite/covers/946f251f-4c45-4211-bcea-82e16359ef26.webp)](https://www.museaigen.com/zh/gallery/rooftop-sunset-back-hug-pov)
 
@@ -86,7 +86,7 @@
 
 ### 客厅涂鸦鼓脸求夸男友 POV
 
-**类型:** 视频 · **比例:** `9:16` · **来源:** [x.com](https://x.com/7998l201/status/2107353193579462871)
+**模型:** [Muse Video](https://www.museaigen.com/zh/models/muse-video) · **类型:** 视频 · **比例:** `9:16` · **来源:** [x.com](https://x.com/7998l201/status/2107353193579462871)
 
 [![客厅涂鸦鼓脸求夸男友 POV](https://img.museaigen.com/datasite/covers/26aed449-91d9-4a78-ae30-5d7243a31769.webp)](https://www.museaigen.com/zh/gallery/living-room-doodle-pouty-cheeks-pov)
 
@@ -105,7 +105,7 @@
 
 ### 海边落日白裙回头男友 POV
 
-**类型:** 视频 · **比例:** `16:9` · **来源:** [x.com](https://x.com/7998l201/status/2107341007495037314)
+**模型:** [Muse Video](https://www.museaigen.com/zh/models/muse-video) · **类型:** 视频 · **比例:** `16:9` · **来源:** [x.com](https://x.com/7998l201/status/2107341007495037314)
 
 [![海边落日白裙回头男友 POV](https://img.museaigen.com/datasite/covers/dcc701c3-0f47-4ef3-956b-e47cfed1670f.webp)](https://www.museaigen.com/zh/gallery/beach-sunset-white-dress-lookback-pov)
 
@@ -124,7 +124,7 @@
 
 ### 深夜客厅猜拳耍赖男友 POV
 
-**类型:** 视频 · **比例:** `9:16` · **来源:** [x.com](https://x.com/7998l201/status/2105684399866159339)
+**模型:** [Muse Video](https://www.museaigen.com/zh/models/muse-video) · **类型:** 视频 · **比例:** `9:16` · **来源:** [x.com](https://x.com/7998l201/status/2105684399866159339)
 
 [![深夜客厅猜拳耍赖男友 POV](https://img.museaigen.com/datasite/covers/abb63b01-092e-4846-bea0-6dbe7d6af467.webp)](https://www.museaigen.com/zh/gallery/late-night-rock-paper-scissors-pov)
 
@@ -143,7 +143,7 @@
 
 ### 新裙试穿魅惑眨眼追逐 POV
 
-**类型:** 视频 · **比例:** `9:16` · **来源:** [x.com](https://x.com/7998l201/status/2107325807287058803)
+**模型:** [Muse Video](https://www.museaigen.com/zh/models/muse-video) · **类型:** 视频 · **比例:** `9:16` · **来源:** [x.com](https://x.com/7998l201/status/2107325807287058803)
 
 [![新裙试穿魅惑眨眼追逐 POV](https://img.museaigen.com/datasite/covers/dcf32952-6add-4095-8cb6-34a561ab540e.webp)](https://www.museaigen.com/zh/gallery/new-dress-playful-wink-chase-pov)
 
@@ -162,7 +162,7 @@
 
 ### 江边晚风拂发男友 POV 靠肩
 
-**类型:** 视频 · **比例:** `9:16` · **来源:** [x.com](https://x.com/7998l201/status/2106801702729089505)
+**模型:** [Muse Video](https://www.museaigen.com/zh/models/muse-video) · **类型:** 视频 · **比例:** `9:16` · **来源:** [x.com](https://x.com/7998l201/status/2106801702729089505)
 
 [![江边晚风拂发男友 POV 靠肩](https://img.museaigen.com/datasite/covers/d4b25797-8bd0-41fd-88a7-e7c99718c5f2.webp)](https://www.museaigen.com/zh/gallery/riverside-evening-breeze-pov-lean)
 
@@ -181,7 +181,7 @@
 
 ### 男友 POV
 
-**类型:** 视频 · **比例:** `9:16`
+**模型:** [Muse Video](https://www.museaigen.com/zh/models/muse-video) · **类型:** 视频 · **比例:** `9:16`
 
 [![男友 POV](https://img.museaigen.com/datasite/covers/6db0962a-a5e4-4381-aff6-717b202bfb84.webp)](https://www.museaigen.com/zh/gallery/boyfriend-pov)
 

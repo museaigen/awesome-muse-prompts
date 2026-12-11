@@ -10,7 +10,7 @@ This collection contains **10** curated prompts.
 
 ### Playful Girlfriend Handheld Phone POV
 
-**Type:** Video · **Aspect Ratio:** `9:16`
+**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `9:16`
 
 [![Playful Girlfriend Handheld Phone POV](https://img.museaigen.com/datasite/covers/e04c3e72-97e9-4864-a07a-ecac715141cb.webp)](https://www.museaigen.com/gallery/playful-girlfriend-handheld-pov)
 
@@ -29,7 +29,7 @@ My girlfriend acting playfully affectionate and clingy toward me, intimate mood,
 
 ### Night Snow Toss and Hair Flip
 
-**Type:** Video · **Aspect Ratio:** `9:16` · **Source:** [x.com](https://x.com/bobolv235824/status/2129066120250531929)
+**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `9:16` · **Source:** [x.com](https://x.com/bobolv235824/status/2129066120250531929)
 
 [![Night Snow Toss and Hair Flip](https://img.museaigen.com/datasite/covers/a4c45bed-424e-47a9-9e84-bb10d680c1e5.webp)](https://www.museaigen.com/gallery/night-snow-street-blonde-hair-toss-follow-cam)
 
@@ -123,7 +123,7 @@ Verify F000 rear view and tilted framing, F028 turn-around position, F034–F040
 
 ### Windy Rooftop Sunset Promise POV
 
-**Type:** Video · **Aspect Ratio:** `9:16` · **Source:** [x.com](https://x.com/7998l201/status/2107296871043744175)
+**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `9:16` · **Source:** [x.com](https://x.com/7998l201/status/2107296871043744175)
 
 [![Windy Rooftop Sunset Promise POV](https://img.museaigen.com/datasite/covers/55f7bc65-0fe8-4dc2-b79d-96b6729336a4.webp)](https://www.museaigen.com/gallery/windy-rooftop-sunset-promise-pov)
 
@@ -142,7 +142,7 @@ Verify F000 rear view and tilted framing, F028 turn-around position, F034–F040
 
 ### Rooftop Sunset Back Hug Boyfriend POV
 
-**Type:** Video · **Aspect Ratio:** `9:16` · **Source:** [x.com](https://x.com/7998l201/status/2106978313550102814)
+**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `9:16` · **Source:** [x.com](https://x.com/7998l201/status/2106978313550102814)
 
 [![Rooftop Sunset Back Hug Boyfriend POV](https://img.museaigen.com/datasite/covers/946f251f-4c45-4211-bcea-82e16359ef26.webp)](https://www.museaigen.com/gallery/rooftop-sunset-back-hug-pov)
 
@@ -161,7 +161,7 @@ Authentic iPhone candid lifestyle shot. Strict first-person perspective througho
 
 ### Living Room Doodle Pouty Cheeks POV
 
-**Type:** Video · **Aspect Ratio:** `9:16` · **Source:** [x.com](https://x.com/7998l201/status/2107353193579462871)
+**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `9:16` · **Source:** [x.com](https://x.com/7998l201/status/2107353193579462871)
 
 [![Living Room Doodle Pouty Cheeks POV](https://img.museaigen.com/datasite/covers/26aed449-91d9-4a78-ae30-5d7243a31769.webp)](https://www.museaigen.com/gallery/living-room-doodle-pouty-cheeks-pov)
 
@@ -180,7 +180,7 @@ Authentic iPhone candid lifestyle shot. Strict first-person perspective througho
 
 ### Beach Sunset White Dress Lookback POV
 
-**Type:** Video · **Aspect Ratio:** `16:9` · **Source:** [x.com](https://x.com/7998l201/status/2107341007495037314)
+**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `16:9` · **Source:** [x.com](https://x.com/7998l201/status/2107341007495037314)
 
 [![Beach Sunset White Dress Lookback POV](https://img.museaigen.com/datasite/covers/dcc701c3-0f47-4ef3-956b-e47cfed1670f.webp)](https://www.museaigen.com/gallery/beach-sunset-white-dress-lookback-pov)
 
@@ -199,7 +199,7 @@ Authentic iPhone candid lifestyle shot. Strict first-person perspective througho
 
 ### Late Night Rock Paper Scissors POV
 
-**Type:** Video · **Aspect Ratio:** `9:16` · **Source:** [x.com](https://x.com/7998l201/status/2105684399866159339)
+**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `9:16` · **Source:** [x.com](https://x.com/7998l201/status/2105684399866159339)
 
 [![Late Night Rock Paper Scissors POV](https://img.museaigen.com/datasite/covers/abb63b01-092e-4846-bea0-6dbe7d6af467.webp)](https://www.museaigen.com/gallery/late-night-rock-paper-scissors-pov)
 
@@ -218,7 +218,7 @@ Vertical 9:16, first-person boyfriend POV, continuing from the previous crayfish
 
 ### New Dress Playful Wink Chase POV
 
-**Type:** Video · **Aspect Ratio:** `9:16` · **Source:** [x.com](https://x.com/7998l201/status/2107325807287058803)
+**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `9:16` · **Source:** [x.com](https://x.com/7998l201/status/2107325807287058803)
 
 [![New Dress Playful Wink Chase POV](https://img.museaigen.com/datasite/covers/dcf32952-6add-4095-8cb6-34a561ab540e.webp)](https://www.museaigen.com/gallery/new-dress-playful-wink-chase-pov)
 
@@ -237,7 +237,7 @@ Vertical 9:16, first-person boyfriend POV, continuing from the previous crayfish
 
 ### Riverside Breeze Boyfriend POV Shoulder Lean
 
-**Type:** Video · **Aspect Ratio:** `9:16` · **Source:** [x.com](https://x.com/7998l201/status/2106801702729089505)
+**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `9:16` · **Source:** [x.com](https://x.com/7998l201/status/2106801702729089505)
 
 [![Riverside Breeze Boyfriend POV Shoulder Lean](https://img.museaigen.com/datasite/covers/d4b25797-8bd0-41fd-88a7-e7c99718c5f2.webp)](https://www.museaigen.com/gallery/riverside-evening-breeze-pov-lean)
 
@@ -256,7 +256,7 @@ Chinese prompt: [POV Boyfriend Perspective, Episode 94, 10s, 9:16 vertical] Auth
 
 ### Boyfriend POV
 
-**Type:** Video · **Aspect Ratio:** `9:16`
+**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `9:16`
 
 [![Boyfriend POV](https://img.museaigen.com/datasite/covers/6db0962a-a5e4-4381-aff6-717b202bfb84.webp)](https://www.museaigen.com/gallery/boyfriend-pov)
 
